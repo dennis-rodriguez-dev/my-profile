@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dennis Rodriguez</title>
+<meta name="description" content="Portfolio of Dennis Rodriguez, maker of Seedtide, a 2D sandbox game you can play right on this page.">
+<script>try{var t=localStorage.getItem('pfTheme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;700&family=Nunito:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+ <div class="top">
+  <a class="logo" href="#top">Dennis<span>.dev</span></a>
+  <nav aria-label="Sections">
+   <a href="#projects">Projects</a>
+   <a href="#experience">Experience</a>
+   <a href="#about">About</a>
+   <a href="#contact">Contact</a>
+   <a class="play" href="#play">Play Seedtide</a>
+   <button id="theme" type="button" aria-label="Switch to dark theme" title="Light or dark"><canvas width="12" height="12"></canvas></button>
+  </nav>
+ </div>
+</header>
+
+<main id="top">
+<section class="hero" aria-label="Profile">
+ <canvas id="scene" aria-hidden="true"></canvas>
+ <div class="card">
+  <div class="prof">
+   <canvas id="ava" width="16" height="16" aria-label="Pixel avatar"></canvas>
+   <div>
+    <h1>Dennis Rodriguez</h1>
+    <p class="role">Game and web developer · Philippines</p>
+   </div>
+  </div>
+  <p class="bio">I make Seedtide, a family-friendly 2D sandbox game where you grow your own grove, mix seeds into new blocks and build with friends. I like work where the code and the play feel meet.</p>
+  <div class="xp" aria-hidden="true"><i></i></div>
+  <div class="xpl"><span>Level up: building Seedtide</span><span>40 pull requests</span></div>
+  <div class="acts">
+   <a class="btn gold" href="#play">Play my game</a>
+   <a class="btn ghost" href="#projects">See projects</a>
+   <a class="btn ghost" href="#contact">Contact</a>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="projects">
+ <div class="wrap">
+  <div class="head">
+   <div><h2>Projects</h2><p class="lead">What I've planted so far. The big one is Seedtide; you can play it further down this page.</p></div>
+  </div>
+  <article class="feat">
+   <div class="shot"><img src="img/seedtide-grove.png" alt="Seedtide: a player standing by the golden Main Door in a grassy grove, with dirt and stone below" width="1149" height="492"></div>
+   <div class="txt">
+    <h3>Seedtide</h3>
+    <p>A 2D sandbox game in the browser. Break blocks to find seeds, plant them, mix two seeds to discover new ones, and build your grove. Friends can visit, chat and trade.</p>
+    <div class="nums">
+     <div><b>261</b>items</div>
+     <div><b>107</b>seed mixes</div>
+     <div><b>169</b>server tests</div>
+     <div><b>40</b>pull requests</div>
+    </div>
+    <ul class="pts">
+     <li>The server checks every block, drop and purchase, so nobody can cheat their bag.</li>
+     <li>Live chat, friends and visits over websockets (Laravel Reverb).</li>
+     <li>Admin panel for players, reports and moderation (Filament).</li>
+    </ul>
+    <ul class="tags"><li>Laravel 13</li><li>PHP 8.3</li><li>JavaScript</li><li>Canvas</li><li>Web Audio</li><li>Reverb</li><li>Filament</li><li>MySQL</li></ul>
+    <div class="acts"><a class="btn gold" href="#play">Play the demo</a></div>
+   </div>
+  </article>
+  <div class="grid3" id="more"></div>
+ </div>
+</section>
+
+<div class="edge dirt"></div>
+<section class="band play" id="play">
+ <div class="wrap">
+  <h2>Play Seedtide</h2>
+  <p class="lead">This is the real game, running only in your browser. Nobody else is here except two friendly bots, and nothing is saved: reload and your grove starts fresh.</p>
+  <div class="screen">
+   <div class="lcd" id="lcd">
+    <div class="poster" id="poster">
+     <div class="go">
+      <b>Your grove is ready</b>
+      <span>Break dirt to find seeds, then plant them.</span>
+      <button class="btn gold" type="button" id="start">Start playing</button>
+     </div>
+    </div>
+   </div>
+  </div>
+  <div class="keys" aria-label="Controls">
+   <span><kbd>A</kbd> <kbd>D</kbd> walk</span>
+   <span><kbd>W</kbd> or <kbd>Space</kbd> jump</span>
+   <span><kbd>Left click</kbd> break</span>
+   <span><kbd>Right click</kbd> place or plant</span>
+   <span><kbd>1</kbd>–<kbd>9</kbd> pick from your bar</span>
+   <span><kbd>X</kbd> drop</span>
+  </div>
+  <div class="underbar">
+   <span>Friends, trading and the market need the full game with an account.</span>
+   <a href="play/index.html" target="_blank" rel="noopener">Open it on its own page</a>
+  </div>
+ </div>
+</section>
+
+<div class="edge dirt"></div>
+<section class="band" id="experience">
+ <div class="wrap">
+  <h2>Experience</h2>
+  <p class="lead">Each layer is a stretch of work, newest on top.</p>
+  <div class="layers" id="layers"></div>
+  <p class="sample"><b>Sample</b> Layers marked Placeholder are examples to swap for real roles.</p>
+ </div>
+</section>
+
+<section class="band" id="about">
+ <div class="wrap about">
+  <div class="txt">
+   <h2>About</h2>
+   <p class="lead">A bit about how I work.</p>
+   <p style="margin-top:16px">I build things people can play with. Seedtide started as a small block world and grew into a full game with its own server, economy and moderation tools. I care about small details: the sound a block makes, a chest lid that swings, a rule the server checks so the game stays fair.</p>
+   <p>When I'm not coding I'm usually sketching pixel art or testing someone else's game to see how it feels.</p>
+   <ul class="facts">
+    <li><b>Based in</b><span>Philippines</span></li>
+    <li><b>Working on</b><span>Seedtide</span></li>
+    <li><b>Open to</b><span>Freelance and full-time roles</span></li>
+   </ul>
+   <p class="sample"><b>Sample</b> The second paragraph and "Open to" are guesses to replace.</p>
+  </div>
+  <div class="bagbox">
+   <h3>Bag of skills</h3>
+   <div class="bag" id="bag"></div>
+  </div>
+ </div>
+</section>
+
+<div class="edge rock"></div>
+<section class="band contact" id="contact">
+ <div class="wrap">
+  <h2>Contact</h2>
+  <p class="lead">You've reached bedrock. Say hi about a project, a job or Seedtide.</p>
+  <div class="links">
+   <div class="lk"><small>Email</small><span class="v" id="mail">hello@example.com</span>
+    <div class="row"><a class="btn gold" id="mailGo" href="mailto:hello@example.com">Write an email</a><button class="btn ghost" type="button" data-copy="mail">Copy</button></div></div>
+   <div class="lk"><small>GitHub</small><span class="v">github.com/dennis-rodriguez-dev</span>
+    <div class="row"><a class="btn ghost" href="https://github.com/dennis-rodriguez-dev" rel="noopener">Open GitHub</a></div></div>
+   <div class="lk"><small>LinkedIn</small><span class="v">linkedin.com/in/your-name</span>
+    <div class="row"><a class="btn ghost" href="https://www.linkedin.com/" rel="noopener">Open LinkedIn</a></div></div>
+  </div>
+  <p class="sample" style="color:#cfc4df"><b>Sample</b> The email and LinkedIn are placeholders.</p>
+ </div>
+</section>
+</main>
+<footer><div class="wrap"><span>© <span id="yr">2026</span> Dennis Rodriguez</span><span>Made with plain HTML, CSS and JavaScript, in Seedtide colours.</span></div></footer>
+
+<script src="site.js"></script>
+</body>
+</html>

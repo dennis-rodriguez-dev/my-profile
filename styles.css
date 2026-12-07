@@ -1,0 +1,167 @@
+/* VOICE everyday, playful and proud: a game maker's own page, friendly like Seedtide itself
+   IDEA a Seedtide grove seen from the side: you start in the sky and dig down. Projects sit on the grass,
+        the game is played in its handheld screen, experience is the soil layers, contact is the bedrock
+   PICTURE a pixel grove drawn live on a canvas (day sky in light, night sky in dark) behind the profile card
+   COLOUR cream ground #efe8da / plum night #17121f, plum ink #2a1f3d, sunflower #ffc23a, sky teal #3fb6c9,
+          grass #5ec24a, dirt #8a5a2b, stone #8f8f9a (the game's own colours)
+   TYPE Pixelify Sans for titles and labels, Nunito for text (the game's two faces)
+   LAYOUT laptop: sky scene full width with the profile card in its left corner, then full-width bands going down.
+          phone: scene band, then card, then everything stacked in one column */
+:root{color-scheme:light dark;
+ --bg:light-dark(#efe8da,#17121f);--ink:light-dark(#2a1f3d,#f1ecf7);--panel:light-dark(#fffaf0,#231b31);
+ --line:light-dark(#d9cfbd,#3a2f4d);--muted:light-dark(#6b5f7a,#b3a8c4);--soft:light-dark(#f4ecdd,#2c2340);
+ --frame:#2a1f3d;--acc:#ffc23a;--teal:#3fb6c9;--grass:#5ec24a;--grass2:#3fae4a;--dirt:#8a5a2b;--dirt2:#6e4520;--stone:#8f8f9a;
+ --btn:light-dark(#2a1f3d,#5b4785);--btnh:light-dark(#3d2e57,#6c58a0);--px:"Pixelify Sans",system-ui,sans-serif}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{scroll-padding-top:76px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Nunito,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:var(--px);font-weight:700;line-height:1.05;letter-spacing:.3px;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,4.4vw,48px)}
+h3{font-size:22px}
+p{margin:0}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(36px,5vw,72px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.lead{color:var(--muted);font-size:17px;max-width:62ch;margin-top:10px}
+.sample{font-size:13px;color:var(--muted);margin-top:14px}
+.sample b{background:var(--acc);color:#2a1f3d;border-radius:4px;padding:0 6px;font:700 12px var(--px)}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+
+/* buttons: the game's chunky buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 18px;border:0;border-radius:10px;background:var(--btn);color:#fff;font:700 16px var(--px);text-decoration:none;cursor:pointer;box-shadow:0 4px 0 #150f20;transition:transform .08s}
+.btn:hover{background:var(--btnh)}
+.btn:active{transform:translateY(3px);box-shadow:0 1px 0 #150f20}
+.btn.gold{background:var(--acc);color:#2a1f3d}
+.btn.gold:hover{background:#ffd25e}
+.btn.ghost{background:var(--panel);color:var(--ink);border:2px solid var(--line);box-shadow:0 4px 0 var(--line)}
+.btn.ghost:hover{background:var(--soft)}
+
+/* header */
+header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(6px);border-bottom:2px solid var(--line)}
+.top{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:10px max(5vw,16px);max-width:1340px;margin:auto}
+.logo{font:700 26px/1 var(--px);text-decoration:none;white-space:nowrap}
+.logo span{color:var(--acc);-webkit-text-stroke:1px var(--frame)}
+nav{display:flex;gap:6px;flex-wrap:wrap;margin-left:auto;align-items:center}
+nav a{font:700 15px var(--px);text-decoration:none;padding:8px 12px;border-radius:10px;border:2px solid transparent}
+nav a:hover{border-color:var(--line);background:var(--panel)}
+nav a.play{background:var(--acc);color:#2a1f3d}
+#theme{width:44px;height:44px;border-radius:10px;border:2px solid var(--line);background:var(--panel);color:var(--ink);cursor:pointer;display:grid;place-items:center;padding:0}
+#theme canvas{width:24px;height:24px;image-rendering:pixelated}
+
+/* hero: the grove */
+.hero{position:relative;min-height:clamp(480px,74svh,680px);display:grid;align-items:center;overflow:hidden;background:var(--teal)}
+.hero #scene{position:absolute;inset:0;width:100%;height:100%;image-rendering:pixelated}
+.card{position:relative;z-index:1;margin-left:max(5vw,16px);width:min(500px,calc(100% - 32px));background:var(--panel);border:3px solid var(--frame);border-radius:16px;padding:22px;box-shadow:0 8px 0 #150f20}
+.prof{display:flex;gap:16px;align-items:center}
+#ava{width:84px;height:84px;border-radius:12px;background:var(--teal);image-rendering:pixelated;flex:none;border:3px solid var(--frame)}
+.card h1{font-size:clamp(34px,5vw,48px)}
+.role{font:700 17px var(--px);color:var(--muted);margin-top:4px}
+.card .bio{margin-top:14px;font-size:17px}
+.xp{height:12px;border-radius:6px;background:var(--soft);border:2px solid var(--line);margin-top:16px;overflow:hidden}
+.xp i{display:block;height:100%;width:72%;background:var(--acc)}
+.xpl{display:flex;justify-content:space-between;font:700 13px var(--px);color:var(--muted);margin-top:4px}
+.acts{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+
+/* pixel edges between layers */
+.edge{height:16px;background:linear-gradient(90deg,var(--e1) 0 50%,var(--e2) 50% 100%) 0 0/32px 8px repeat-x,linear-gradient(var(--e2),var(--e2)) 0 8px/100% 8px no-repeat}
+.edge.grass{--e1:var(--grass);--e2:var(--grass2);background-color:var(--bg)}
+.edge.dirt{--e1:var(--dirt);--e2:var(--dirt2)}
+.edge.rock{--e1:#5d5670;--e2:#2a1f3d}
+
+/* projects */
+.head{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:24px}
+.feat{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);background:var(--panel);border:3px solid var(--frame);border-radius:16px;overflow:hidden;box-shadow:0 8px 0 #150f20}
+.feat .shot{background:var(--teal);border-right:3px solid var(--frame);display:flex}
+.feat .shot img{width:100%;height:100%;object-fit:cover;object-position:50% 40%;image-rendering:pixelated}
+.feat .txt{padding:24px;display:flex;flex-direction:column;gap:12px}
+.feat .txt h3{font-size:30px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;padding:0;margin:0;list-style:none}
+.tags li{font:700 13px var(--px);background:var(--soft);border:2px solid var(--line);border-radius:8px;padding:3px 8px}
+.nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.nums div{background:var(--soft);border-radius:10px;padding:8px 10px;font-size:13px;color:var(--muted)}
+.nums b{display:block;font:700 24px var(--px);color:var(--ink)}
+.feat ul.pts{margin:0;padding-left:20px}
+.feat ul.pts li{margin:3px 0}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:22px}
+.proj{background:var(--panel);border:2px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:10px}
+.proj .ic{width:48px;height:48px;image-rendering:pixelated}
+.proj.empty{background:transparent;border:2px dashed color-mix(in srgb,var(--dirt) 70%,var(--line));color:var(--muted)}
+.proj.empty h3{color:var(--ink)}
+.proj .more{margin-top:auto;font:700 15px var(--px)}
+
+/* play: the handheld screen in the dirt */
+.play{background:var(--dirt);background-image:radial-gradient(var(--dirt2) 18%,transparent 19%);background-size:24px 24px;color:#fff6e6}
+.play .lead{color:#f4dfc4}
+.play h2{color:#fff}
+.screen{background:var(--frame);border-radius:20px;padding:12px;box-shadow:0 10px 0 #150f20;margin-top:24px}
+.lcd{position:relative;border-radius:12px;overflow:hidden;background:#3fb6c9;height:clamp(560px,82svh,820px)}
+.lcd iframe{position:absolute;inset:0;width:100%;height:100%;border:0;background:var(--bg)}
+.poster{position:absolute;inset:0;display:grid;place-items:center;background:#3fb6c9 url(img/seedtide-grove.png) 50% 70%/cover no-repeat;image-rendering:pixelated}
+.poster .go{display:grid;gap:10px;justify-items:center;background:#2a1f3dcc;border-radius:16px;padding:22px 26px;text-align:center;color:#fff;max-width:90%}
+.poster .go b{font:700 26px var(--px)}
+.keys{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:18px;font-size:15px}
+.keys span{white-space:nowrap}
+kbd{font:700 13px var(--px);background:#fff6e6;color:#2a1f3d;border-radius:6px;padding:2px 7px;box-shadow:0 2px 0 #00000055}
+.underbar{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center;margin-top:16px}
+.underbar a{color:#fff6e6;font:700 15px var(--px)}
+
+/* experience: soil layers */
+.layers{margin-top:26px;border:3px solid var(--frame);border-radius:16px;overflow:hidden}
+.layer{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:24px;padding:22px 24px;background:var(--lc);color:var(--lt)}
+.layer+.layer{border-top:3px dashed #00000030}
+.layer .yr{font:700 clamp(22px,3vw,30px)/1.1 var(--px);white-space:nowrap;min-width:6.5em}
+.layer h3 small{font:600 16px Nunito;opacity:.85;display:block;margin-top:4px}
+.layer p{margin-top:8px;max-width:70ch}
+.l1{--lc:#5ec24a;--lt:#17230f}
+.l2{--lc:#8a5a2b;--lt:#fff6e6}
+.l3{--lc:#6e4520;--lt:#fff6e6}
+.l4{--lc:#77778a;--lt:#fff}
+.layer.ph{opacity:.92}
+.layer.ph h3::after{content:"Placeholder";font:700 12px var(--px);background:var(--acc);color:#2a1f3d;border-radius:4px;padding:2px 6px;margin-left:10px;vertical-align:middle}
+
+/* about: bag of skills */
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.about .txt p+p{margin-top:12px}
+.bagbox{background:var(--frame);border-radius:16px;padding:16px;box-shadow:0 8px 0 #150f20;color:#fff}
+.bagbox h3{font-size:18px;margin-bottom:10px}
+.bag{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:8px}
+.slot{display:flex;align-items:center;gap:8px;background:#3a2f4d;border:2px solid #4d4066;border-radius:10px;padding:8px;font:700 14px var(--px)}
+.slot canvas{width:24px;height:24px;image-rendering:pixelated;flex:none}
+.facts{margin:16px 0 0;padding:0;list-style:none;display:grid;gap:8px}
+.facts li{display:flex;gap:10px}
+.facts b{font-family:var(--px);min-width:6.5em}
+
+/* contact: bedrock */
+.contact{background:#2a1f3d;color:#f1ecf7}
+.contact .lead{color:#cfc4df}
+.contact h2{color:#fff}
+.links{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:24px}
+.lk{background:#231b31;border:2px solid #4d4066;border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:8px}
+.lk small{font:700 14px var(--px);color:var(--acc)}
+.lk .v{font-size:17px;font-weight:700;overflow-wrap:anywhere}
+.lk .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto}
+.lk .btn{min-height:40px;font-size:14px}
+footer{background:#17121f;color:#b3a8c4;padding:18px max(5vw,16px);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+@media(max-width:900px){
+ .feat{grid-template-columns:minmax(0,1fr)}
+ .feat .shot{border-right:0;border-bottom:3px solid var(--frame);aspect-ratio:16/8}
+ .grid3,.links{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+ .about{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:600px){
+ nav a:not(.play){display:none}
+ .hero{display:block;min-height:0;padding-top:220px;padding-bottom:20px;background:var(--bg)}
+ .hero #scene{height:300px;bottom:auto}
+ .card{margin:0 auto}
+ .grid3,.links{grid-template-columns:minmax(0,1fr)}
+ .nums{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .layer{grid-template-columns:minmax(0,1fr);gap:6px}
+ .lcd{height:auto;aspect-ratio:4/5}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
