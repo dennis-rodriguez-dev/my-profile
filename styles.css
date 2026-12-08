@@ -112,10 +112,10 @@ kbd{font:700 13px var(--px);background:#fff6e6;color:#2a1f3d;border-radius:6px;p
 .underbar a{color:#fff6e6;font:700 15px var(--px)}
 
 /* experience: soil layers */
-.layers{margin-top:26px;border:3px solid var(--frame);border-radius:16px;overflow:hidden}
-.layer{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:24px;padding:22px 24px;background:var(--lc);color:var(--lt)}
+.layers{margin-top:26px;border:3px solid var(--frame);border-radius:16px;overflow:hidden;display:grid;grid-template-columns:max-content minmax(0,1fr)}
+.layer{grid-column:1/-1;display:grid;grid-template-columns:subgrid;gap:24px;padding:22px 24px;background:var(--lc);color:var(--lt)}
 .layer+.layer{border-top:3px dashed #00000030}
-.layer .yr{font:700 clamp(22px,3vw,30px)/1.1 var(--px);white-space:nowrap;min-width:6.5em}
+.layer .yr{font:700 clamp(22px,3vw,30px)/1.1 var(--px);white-space:nowrap}
 .layer h3 small{font:600 16px Nunito;opacity:.85;display:block;margin-top:4px}
 .layer p{margin-top:8px;max-width:70ch}
 .l1{--lc:#5ec24a;--lt:#17230f}
@@ -166,7 +166,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
  .card h1{font-size:31px}
  .grid3,.links{grid-template-columns:minmax(0,1fr)}
  .nums{grid-template-columns:repeat(2,minmax(0,1fr))}
- .layer{grid-template-columns:minmax(0,1fr);gap:6px}
+ .layers{grid-template-columns:minmax(0,1fr)}
+ .layer{gap:6px}
  .lcd{height:auto;aspect-ratio:4/5}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
