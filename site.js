@@ -134,8 +134,10 @@ const sceneIO = new IntersectionObserver(es => { visible = es[0].isIntersecting;
 sceneIO.observe(sc);
 if (!reduce) { const loop = t => { if (visible && !document.hidden) drawScene(t); requestAnimationFrame(loop); }; requestAnimationFrame(loop); }
 
-// avatar
+// avatar: the photo in img/profile.jpg if there is one, the pixel avatar otherwise
 icon($('ava'), 'ava');
+{ const ph = $('photo'), show = () => { if (ph.naturalWidth) { ph.hidden = false; $('ava').hidden = true; } };
+  if (ph.complete) show(); else ph.addEventListener('load', show); }
 
 // ===== lists =====
 $('more').innerHTML = MORE.map((p, i) => `<article class="proj${p.empty ? ' empty' : ''}"><canvas class="ic" data-ic="${esc(p.ic)}" width="12" height="12" aria-hidden="true"></canvas><h3>${esc(p.t)}</h3><p>${esc(p.d)}</p>${p.tags ? `<ul class="tags">${p.tags.map(t => `<li>${esc(t)}</li>`).join('')}</ul>` : ''}${p.links ? `<div class="plinks">${p.links.map(l => `<a class="btn ghost" href="${esc(l[1])}" rel="noopener">${esc(l[0])}</a>`).join('')}</div>` : ''}</article>`).join('');
