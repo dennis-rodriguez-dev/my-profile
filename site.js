@@ -7,7 +7,7 @@ const MORE = [
 ];
 const LAYERS = [
   { yr: '2026 – now', t: 'Seedtide', sub: 'Personal project', d: 'Designing and building a 2D sandbox game end to end: the canvas client, the Laravel server that checks every move, live chat, the admin panel and deployment.', c: 'l1' },
-  { yr: 'Jan 2025 – now', t: 'Web Developer (part-time)', sub: 'AR PixelCraft · Remote', d: 'Develop and maintain web apps in PHP, Laravel and MySQL, and connect front-end features to the backend through REST APIs. Maintain Java desktop apps with fixes and enhancements. Basic AWS deployment: EC2 and Lightsail instances, RDS databases, snapshots, key pairs and security groups. Work in a team with Git and GitLab; use Claude Code and review, test and debug all AI-written code before release.', c: 'l2' },
+  { yr: 'Jan 2025 – now', t: 'Web Developer (part-time)', sub: 'AR PixelCraft · Remote', d: 'Develop and maintain web apps in PHP, Laravel and MySQL, and connect front-end features to the backend through REST APIs. Maintain Java desktop apps with fixes and enhancements. Basic AWS deployment: EC2 and Lightsail instances, RDS databases, snapshots, key pairs and security groups, plus hosting web apps with Amplify, S3 and CloudFront. Work in a team with Git and GitLab; use Claude Code and review, test and debug all AI-written code before release.', c: 'l2' },
   { yr: 'Mar – May 2025', t: 'SEO Intern (OJT)', sub: 'Makerspace Innovhub', d: 'Ran baseline SEO audits when sites were onboarded, applied fixes, then ran follow-up audits to report gains in traffic and page health. Keyword research and on-page and technical SEO, tracked in Google Analytics.', c: 'l3' },
   { yr: '2021 – 2025', t: 'BS Information Technology', sub: 'Universidad de Dagupan · Dagupan City', d: 'Graduated August 2025. Capstone: the backend of a centralized analytics dashboard for SMEs.', c: 'l4' },
   { yr: 'Apr 2019 – May 2021', t: 'Junior Web Developer', sub: 'TMDC IT Solutions', d: 'Built 10+ responsive WordPress websites, customised themes for mobile-friendly, cross-browser layouts, and applied on-page SEO.', c: 'l5' }
@@ -15,7 +15,7 @@ const LAYERS = [
 // skills shown as items in the bag; colours are Seedtide blocks
 const SKILLS = [
   ['PHP', 'stone'], ['Laravel', 'lava'], ['MySQL', 'dirt'], ['SQL', 'dirt'], ['JavaScript', 'gold'], ['HTML5', 'lava'], ['CSS3', 'water'], ['Java', 'lava'],
-  ['WordPress', 'water'], ['REST APIs', 'grass'], ['MVC', 'stone'], ['Git', 'lava'], ['GitLab', 'gold'], ['GitHub', 'stone'], ['AWS EC2', 'gold'], ['Lightsail', 'water'], ['RDS', 'dirt'], ['Claude Code', 'gold'],
+  ['WordPress', 'water'], ['REST APIs', 'grass'], ['MVC', 'stone'], ['Git', 'lava'], ['GitLab', 'gold'], ['GitHub', 'stone'], ['AWS EC2', 'gold'], ['Lightsail', 'water'], ['RDS', 'dirt'], ['Amplify', 'lava'], ['S3', 'grass'], ['CloudFront', 'water'], ['Claude Code', 'gold'],
   ['SEO', 'grass'], ['Google Analytics', 'gold'], ['Search Console', 'water'], ['Responsive design', 'grass'], ['HTML Canvas', 'grass']
 ];
 
