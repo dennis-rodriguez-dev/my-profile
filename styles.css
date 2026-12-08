@@ -91,7 +91,8 @@ nav a.play{background:var(--acc);color:#2a1f3d}
 .proj .ic{width:48px;height:48px;image-rendering:pixelated}
 .proj.empty{background:transparent;border:2px dashed color-mix(in srgb,var(--dirt) 70%,var(--line));color:var(--muted)}
 .proj.empty h3{color:var(--ink)}
-.proj .more{margin-top:auto;font:700 15px var(--px)}
+.plinks{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto;padding-top:6px}
+.plinks .btn{min-height:40px;font-size:14px}
 
 /* play: the handheld screen in the dirt */
 .play{background:var(--dirt);background-image:radial-gradient(var(--dirt2) 18%,transparent 19%);background-size:24px 24px;color:#fff6e6}
