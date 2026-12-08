@@ -57,6 +57,7 @@ nav a.play{background:var(--acc);color:#2a1f3d}
 .hero #scene{position:absolute;inset:0;width:100%;height:100%;image-rendering:pixelated}
 .card{position:relative;z-index:1;margin-left:max(5vw,16px);width:min(500px,calc(100% - 32px));background:var(--panel);border:3px solid var(--frame);border-radius:16px;padding:22px;box-shadow:0 8px 0 #150f20}
 .prof{display:flex;gap:16px;align-items:center}
+#photo{width:84px;height:84px;border-radius:12px;object-fit:cover;flex:none;border:3px solid var(--frame);background:var(--teal)}
 #ava{width:84px;height:84px;border-radius:12px;background:var(--teal);image-rendering:pixelated;flex:none;border:3px solid var(--frame)}
 .card h1{font-size:clamp(34px,5vw,48px)}
 .role{font:700 17px var(--px);color:var(--muted);margin-top:4px}
@@ -91,7 +92,8 @@ nav a.play{background:var(--acc);color:#2a1f3d}
 .proj .ic{width:48px;height:48px;image-rendering:pixelated}
 .proj.empty{background:transparent;border:2px dashed color-mix(in srgb,var(--dirt) 70%,var(--line));color:var(--muted)}
 .proj.empty h3{color:var(--ink)}
-.proj .more{margin-top:auto;font:700 15px var(--px)}
+.plinks{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto;padding-top:6px}
+.plinks .btn{min-height:40px;font-size:14px}
 
 /* play: the handheld screen in the dirt */
 .play{background:var(--dirt);background-image:radial-gradient(var(--dirt2) 18%,transparent 19%);background-size:24px 24px;color:#fff6e6}
@@ -120,6 +122,7 @@ kbd{font:700 13px var(--px);background:#fff6e6;color:#2a1f3d;border-radius:6px;p
 .l2{--lc:#8a5a2b;--lt:#fff6e6}
 .l3{--lc:#6e4520;--lt:#fff6e6}
 .l4{--lc:#77778a;--lt:#fff}
+.l5{--lc:#45454f;--lt:#fff}
 .layer.ph{opacity:.92}
 .layer.ph h3::after{content:"Placeholder";font:700 12px var(--px);background:var(--acc);color:#2a1f3d;border-radius:4px;padding:2px 6px;margin-left:10px;vertical-align:middle}
 

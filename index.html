@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Dennis Rodriguez</title>
-<meta name="description" content="Portfolio of Dennis Rodriguez, maker of Seedtide, a 2D sandbox game you can play right on this page.">
+<meta name="description" content="Dennis Rodriguez, web developer in Quezon City (PHP, Laravel, MySQL, WordPress) and maker of Seedtide, a 2D sandbox game you can play on this page.">
 <script>try{var t=localStorage.getItem('pfTheme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -31,15 +31,17 @@
  <canvas id="scene" aria-hidden="true"></canvas>
  <div class="card">
   <div class="prof">
+   <!-- Profile picture: save a square photo as img/profile.jpg (about 400 x 400 px). Until that file exists, the pixel avatar shows. -->
+   <img id="photo" src="img/profile.jpg" alt="Dennis Rodriguez" width="84" height="84" hidden>
    <canvas id="ava" width="16" height="16" aria-label="Pixel avatar"></canvas>
    <div>
     <h1>Dennis Rodriguez</h1>
-    <p class="role">Game and web developer · Philippines</p>
+    <p class="role">Web developer · Quezon City, Philippines</p>
    </div>
   </div>
-  <p class="bio">I make Seedtide, a family-friendly 2D sandbox game where you grow your own grove, mix seeds into new blocks and build with friends. I like work where the code and the play feel meet.</p>
+  <p class="bio">I build database-driven web apps in PHP, Laravel and MySQL and deploy them on AWS, with close to 4 years of web work behind me. On the side I make Seedtide, a 2D sandbox game you can play right on this page.</p>
   <div class="xp" aria-hidden="true"><i></i></div>
-  <div class="xpl"><span>Level up: building Seedtide</span><span>40 pull requests</span></div>
+  <div class="xpl"><span>BS Information Technology, 2025</span><span>Open to web developer roles</span></div>
   <div class="acts">
    <a class="btn gold" href="#play">Play my game</a>
    <a class="btn ghost" href="#projects">See projects</a>
@@ -51,7 +53,7 @@
 <section class="band" id="projects">
  <div class="wrap">
   <div class="head">
-   <div><h2>Projects</h2><p class="lead">What I've planted so far. The big one is Seedtide; you can play it further down this page.</p></div>
+   <div><h2>Projects</h2><p class="lead">Things I've built. Seedtide is my own game, and you can play it further down this page.</p></div>
   </div>
   <article class="feat">
    <div class="shot"><img src="img/seedtide-grove.png" alt="Seedtide: a player standing by the golden Main Door in a grassy grove, with dirt and stone below" width="1149" height="492"></div>
@@ -112,9 +114,8 @@
 <section class="band" id="experience">
  <div class="wrap">
   <h2>Experience</h2>
-  <p class="lead">Each layer is a stretch of work, newest on top.</p>
+  <p class="lead">Each layer is a stretch of work or study, newest on top.</p>
   <div class="layers" id="layers"></div>
-  <p class="sample"><b>Sample</b> Layers marked Placeholder are examples to swap for real roles.</p>
  </div>
 </section>
 
@@ -123,14 +124,13 @@
   <div class="txt">
    <h2>About</h2>
    <p class="lead">A bit about how I work.</p>
-   <p style="margin-top:16px">I build things people can play with. Seedtide started as a small block world and grew into a full game with its own server, economy and moderation tools. I care about small details: the sound a block makes, a chest lid that swings, a rule the server checks so the game stays fair.</p>
-   <p>When I'm not coding I'm usually sketching pixel art or testing someone else's game to see how it feels.</p>
+   <p style="margin-top:16px">I'm a BS Information Technology graduate from Universidad de Dagupan (August 2025). I started out building responsive WordPress sites for clients, and now I work on Laravel and MySQL web apps: REST APIs, connecting front-end features to the backend, and fixing bugs from user requirements.</p>
+   <p>I work with Git and GitLab in a team, and I use Claude Code to move faster, but I review, test and debug every line before it ships. I also know on-page and technical SEO, so the sites I build can be found.</p>
    <ul class="facts">
-    <li><b>Based in</b><span>Philippines</span></li>
-    <li><b>Working on</b><span>Seedtide</span></li>
-    <li><b>Open to</b><span>Freelance and full-time roles</span></li>
+    <li><b>Based in</b><span>Quezon City, Philippines</span></li>
+    <li><b>Languages</b><span>Filipino, English</span></li>
+    <li><b>Looking for</b><span>A web developer role</span></li>
    </ul>
-   <p class="sample"><b>Sample</b> The second paragraph and "Open to" are guesses to replace.</p>
   </div>
   <div class="bagbox">
    <h3>Bag of skills</h3>
@@ -143,16 +143,15 @@
 <section class="band contact" id="contact">
  <div class="wrap">
   <h2>Contact</h2>
-  <p class="lead">You've reached bedrock. Say hi about a project, a job or Seedtide.</p>
+  <p class="lead">You've reached bedrock. Get in touch about a role, a project or Seedtide.</p>
   <div class="links">
-   <div class="lk"><small>Email</small><span class="v" id="mail">hello@example.com</span>
-    <div class="row"><a class="btn gold" id="mailGo" href="mailto:hello@example.com">Write an email</a><button class="btn ghost" type="button" data-copy="mail">Copy</button></div></div>
+   <div class="lk"><small>Email</small><span class="v" id="mail">dennisrodriguez.it@gmail.com</span>
+    <div class="row"><a class="btn gold" id="mailGo" href="mailto:dennisrodriguez.it@gmail.com">Write an email</a><button class="btn ghost" type="button" data-copy="mail">Copy</button></div></div>
    <div class="lk"><small>GitHub</small><span class="v">github.com/dennis-rodriguez-dev</span>
     <div class="row"><a class="btn ghost" href="https://github.com/dennis-rodriguez-dev" rel="noopener">Open GitHub</a></div></div>
-   <div class="lk"><small>LinkedIn</small><span class="v">linkedin.com/in/your-name</span>
-    <div class="row"><a class="btn ghost" href="https://www.linkedin.com/" rel="noopener">Open LinkedIn</a></div></div>
+   <div class="lk"><small>LinkedIn</small><span class="v">linkedin.com/in/dennis-rodriguez-dev</span>
+    <div class="row"><a class="btn ghost" href="https://www.linkedin.com/in/dennis-rodriguez-dev" rel="noopener">Open LinkedIn</a></div></div>
   </div>
-  <p class="sample" style="color:#cfc4df"><b>Sample</b> The email and LinkedIn are placeholders.</p>
  </div>
 </section>
 </main>
