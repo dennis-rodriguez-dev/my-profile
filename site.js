@@ -1,20 +1,22 @@
 {
 // ===== Content: edit these lists to change the page =====
 const MORE = [
-  { ic: 'sprout', t: 'This portfolio', d: 'Plain HTML, CSS and JavaScript in Seedtide colours, with the real game built in. No server: the game runs in your browser.', link: '#top', more: 'You are here' },
-  { ic: 'plot', t: 'Empty plot', d: 'Room for your next project: a name, one line on what it does, and a link.', empty: true },
-  { ic: 'plot', t: 'Empty plot', d: 'Room for another project, a game jam entry or a client site.', empty: true }
+  { ic: 'chart', t: 'Analytics dashboard for SMEs', d: 'Capstone project (2024 – 2025), backend developer. A Laravel and MySQL backend that brings data from 3 business systems into one platform, with REST APIs that feed unified reports and charts.', tags: ['Laravel', 'MySQL', 'REST APIs'] },
+  { ic: 'site', t: 'WordPress client sites', d: 'At TMDC IT Solutions (2019 – 2021) I built 10+ responsive WordPress sites to client requirements, with custom themes, cross-browser testing and on-page SEO.', tags: ['WordPress', 'CSS', 'SEO'] },
+  { ic: 'sprout', t: 'This portfolio', d: 'Plain HTML, CSS and JavaScript in Seedtide colours, with the real game built in. No server: the game runs in your browser.', tags: ['HTML', 'CSS', 'JavaScript'], link: '#top', more: 'You are here' }
 ];
 const LAYERS = [
-  { yr: '2026 – now', t: 'Seedtide', sub: 'Solo developer', d: 'Designing and building the game end to end: the canvas client, the Laravel server that checks every move, live chat, the admin panel, payments and deployment.', c: 'l1' },
-  { yr: '20XX – 20XX', t: 'Your role', sub: 'Company or client', d: 'One or two lines on what you built and what changed because of it.', c: 'l2', ph: 1 },
-  { yr: '20XX – 20XX', t: 'Your role', sub: 'Company or client', d: 'An earlier job, internship or big school project.', c: 'l3', ph: 1 },
-  { yr: '20XX', t: 'Education', sub: 'School and course', d: 'Your degree, course or bootcamp, and the year you finished.', c: 'l4', ph: 1 }
+  { yr: '2026 – now', t: 'Seedtide', sub: 'Personal project', d: 'Designing and building a 2D sandbox game end to end: the canvas client, the Laravel server that checks every move, live chat, the admin panel and deployment.', c: 'l1' },
+  { yr: 'Jan 2025 – now', t: 'Web Developer (part-time)', sub: 'AR PixelCraft · Remote', d: 'Develop and maintain web apps in PHP, Laravel and MySQL, and connect front-end features to the backend through REST APIs. Maintain Java desktop apps with fixes and enhancements. Work in a team with Git and GitLab; use Claude Code and review, test and debug all AI-written code before release.', c: 'l2' },
+  { yr: 'Mar – May 2025', t: 'SEO Intern (OJT)', sub: 'Makerspace Innovhub', d: 'Ran baseline SEO audits when sites were onboarded, applied fixes, then ran follow-up audits to report gains in traffic and page health. Keyword research and on-page and technical SEO, tracked in Google Analytics.', c: 'l3' },
+  { yr: '2021 – 2025', t: 'BS Information Technology', sub: 'Universidad de Dagupan · Dagupan City', d: 'Graduated August 2025. Capstone: the backend of a centralized analytics dashboard for SMEs.', c: 'l4' },
+  { yr: 'Apr 2019 – May 2021', t: 'Junior Web Developer', sub: 'TMDC IT Solutions', d: 'Built 10+ responsive WordPress websites, customised themes for mobile-friendly, cross-browser layouts, and applied on-page SEO.', c: 'l5' }
 ];
 // skills shown as items in the bag; colours are Seedtide blocks
 const SKILLS = [
-  ['PHP', 'stone'], ['Laravel', 'lava'], ['JavaScript', 'gold'], ['HTML Canvas', 'grass'], ['CSS', 'water'], ['MySQL', 'dirt'],
-  ['Reverb', 'water'], ['Filament', 'gold'], ['Web Audio', 'grass'], ['Vite', 'lava'], ['PHPUnit', 'stone'], ['Linux deploy', 'dirt']
+  ['PHP', 'stone'], ['Laravel', 'lava'], ['MySQL', 'dirt'], ['SQL', 'dirt'], ['JavaScript', 'gold'], ['HTML5', 'lava'], ['CSS3', 'water'], ['Java', 'lava'],
+  ['WordPress', 'water'], ['REST APIs', 'grass'], ['MVC', 'stone'], ['Git', 'lava'], ['GitLab', 'gold'], ['GitHub', 'stone'], ['Claude Code', 'gold'],
+  ['SEO', 'grass'], ['Google Analytics', 'gold'], ['Search Console', 'water'], ['Responsive design', 'grass'], ['HTML Canvas', 'grass']
 ];
 
 const $ = id => document.getElementById(id);
@@ -31,6 +33,8 @@ const SPR = {
   sun: ['....YYYY....', '..YYYYYYYY..', '.YYYYYYYYYY.', '.YYYYYYYYYY.', 'YYYYYYYYYYYY', 'YYYYYYYYYYYY', 'YYYYYYYYYYYY', 'YYYYYYYYYYYY', '.YYYYYYYYYY.', '.YYYYYYYYYY.', '..YYYYYYYY..', '....YYYY....'],
   moon: ['....wwww....', '..wwww......', '.www........', '.www........', 'www.........', 'www.........', 'www.........', 'www.........', '.www........', '.wwww.......', '..wwwww.....', '....wwww....'],
   plot: ['............', '............', '............', '....k..k....', '.....kk.....', '............', 'gggggggggggg', 'dddDdddddDdd', 'dDdddddDdddd', 'ddddDddddddD', 'dddddddDdddd', 'DdddddDddddd'],
+  chart: ['............', '..........y.', '.........yy.', '.......yy...', '..t...y.....', '..t.yy......', '..tt...p....', '..tt..pp.t..', '..tt..pp.tt.', '..tt..pp.tt.', '..tt..pp.tt.', 'kkkkkkkkkkkk'],
+  site: ['kkkkkkkkkkkk', 'keyYkwwwwwwk', 'kkkkkkkkkkkk', 'kttttttttttk', 'kttttttttttk', 'kwwwwkggggkk', 'kwwwwkggggkk', 'kwwwwkkkkkkk', 'kwwwwkrrrrrk', 'kwwwwkrrrrrk', 'kwwwwkkkkkkk', 'kkkkkkkkkkkk'],
   sun12: ['....Y..Y....', '.Y........Y.', '....YYYY....', '...YYYYYY...', 'Y.YYYYYYYY.Y', '..YYYYYYYY..', '..YYYYYYYY..', 'Y.YYYYYYYY.Y', '...YYYYYY...', '....YYYY....', '.Y........Y.', '....Y..Y....'],
   moon12: ['....wwww....', '..wwww......', '.www........', '.ww.........', 'www.........', 'www.........', 'www.........', 'www.........', '.ww.........', '.www......w.', '..wwww.www..', '....wwww....']
 };
@@ -132,7 +136,7 @@ if (!reduce) { const loop = t => { if (visible && !document.hidden) drawScene(t)
 icon($('ava'), 'ava');
 
 // ===== lists =====
-$('more').innerHTML = MORE.map((p, i) => `<article class="proj${p.empty ? ' empty' : ''}"><canvas class="ic" data-ic="${esc(p.ic)}" width="12" height="12" aria-hidden="true"></canvas><h3>${esc(p.t)}</h3><p>${esc(p.d)}</p>${p.link ? `<a class="more" href="${esc(p.link)}">${esc(p.more || 'Open')}</a>` : ''}</article>`).join('');
+$('more').innerHTML = MORE.map((p, i) => `<article class="proj${p.empty ? ' empty' : ''}"><canvas class="ic" data-ic="${esc(p.ic)}" width="12" height="12" aria-hidden="true"></canvas><h3>${esc(p.t)}</h3><p>${esc(p.d)}</p>${p.tags ? `<ul class="tags">${p.tags.map(t => `<li>${esc(t)}</li>`).join('')}</ul>` : ''}${p.link ? `<a class="more" href="${esc(p.link)}">${esc(p.more || 'Open')}</a>` : ''}</article>`).join('');
 document.querySelectorAll('canvas[data-ic]').forEach(c => icon(c, c.dataset.ic));
 $('layers').innerHTML = LAYERS.map(l => `<div class="layer ${esc(l.c)}${l.ph ? ' ph' : ''}"><div class="yr">${esc(l.yr)}</div><div><h3>${esc(l.t)}<small>${esc(l.sub)}</small></h3><p>${esc(l.d)}</p></div></div>`).join('');
 const BLOCK = { stone: ['#8f8f9a', '#6c6c7a'], lava: ['#ff8a1f', '#c8452c'], gold: ['#ffc23a', '#d99a12'], grass: ['#5ec24a', '#3fae4a'], water: ['#3fb6c9', '#2a8ea0'], dirt: ['#8a5a2b', '#6e4520'] };

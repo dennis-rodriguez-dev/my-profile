@@ -120,6 +120,7 @@ kbd{font:700 13px var(--px);background:#fff6e6;color:#2a1f3d;border-radius:6px;p
 .l2{--lc:#8a5a2b;--lt:#fff6e6}
 .l3{--lc:#6e4520;--lt:#fff6e6}
 .l4{--lc:#77778a;--lt:#fff}
+.l5{--lc:#45454f;--lt:#fff}
 .layer.ph{opacity:.92}
 .layer.ph h3::after{content:"Placeholder";font:700 12px var(--px);background:var(--acc);color:#2a1f3d;border-radius:4px;padding:2px 6px;margin-left:10px;vertical-align:middle}
 
